@@ -9,7 +9,7 @@ Spring Boot, Hibernate and Oracle DB.
 - 🔌 I integrate third-party financial and notification APIs
 - 🎓 MCA, Chandigarh University (2025) · BCA **Gold Medalist**, Rama University
 
-🌐 **Portfolio:** [alashutosh.github.io/Portfolio](https://alashutosh.github.io/Portfolio/) &nbsp;·&nbsp;
+🌐 **Portfolio:** [ashutosh-gupta84.github.io/Portfolio](https://ashutosh-gupta84.github.io/Portfolio/) &nbsp;·&nbsp;
 💼 **LinkedIn:** [ashutosh-gupta84](https://www.linkedin.com/in/ashutosh-gupta84/)
 
 ### 🛠️ Tech stack
@@ -42,12 +42,12 @@ Spring Boot, Hibernate and Oracle DB.
 
 | Project | What it is | Tech |
 |---|---|---|
-| [Banking App](https://github.com/AlAshutosh/Banking-App) | Core-banking REST API: accounts, atomic fund transfers, transaction history, validation, unit tests | Spring Boot · JPA/Hibernate · MySQL · JUnit |
-| [Blog Application](https://github.com/AlAshutosh/Blog-Application) | Blog platform with Spring Security login, owner-only editing and word-analytics reports | Spring Boot · Spring Security · Thymeleaf · MySQL |
-| [Railway Reservation System](https://github.com/AlAshutosh/Railway-Reservation-System) | Train ticket booking with passenger and admin dashboards | Python · Django · SQLite |
-| [Coffee Shop Sales Analysis](https://github.com/AlAshutosh/Coffee-Shop-Sales-Analysis) | Dashboard on $698K of sales: peak hours, top products | Excel · Power Query |
-| [Calculator](https://github.com/AlAshutosh/Calculator) | Cross-platform calculator app | Flutter · Dart |
-| [Temperature Converter](https://github.com/AlAshutosh/Temperature-Converter) | Android app for °C ⇄ °F | Android · Java |
+| [Banking App](https://github.com/Ashutosh-Gupta84/Banking-App) | Core-banking REST API: accounts, atomic fund transfers, transaction history, validation, unit tests | Spring Boot · JPA/Hibernate · MySQL · JUnit |
+| [Blog Application](https://github.com/Ashutosh-Gupta84/Blog-Application) | Blog platform with Spring Security login, owner-only editing and word-analytics reports | Spring Boot · Spring Security · Thymeleaf · MySQL |
+| [Railway Reservation System](https://github.com/Ashutosh-Gupta84/Railway-Reservation-System) | Train ticket booking with passenger and admin dashboards | Python · Django · SQLite |
+| [Coffee Shop Sales Analysis](https://github.com/Ashutosh-Gupta84/Coffee-Shop-Sales-Analysis) | Dashboard on $698K of sales: peak hours, top products | Excel · Power Query |
+| [Calculator](https://github.com/Ashutosh-Gupta84/Calculator) | Cross-platform calculator app | Flutter · Dart |
+| [Temperature Converter](https://github.com/Ashutosh-Gupta84/Temperature-Converter) | Android app for °C ⇄ °F | Android · Java |
 
 ### 📜 Certifications
 
