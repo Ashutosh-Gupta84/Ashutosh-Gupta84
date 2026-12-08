@@ -46,7 +46,6 @@ Spring Boot, Hibernate and Oracle DB.
 | [Blog Application](https://github.com/AlAshutosh/Blog-Application) | Blog platform with Spring Security login, owner-only editing and word-analytics reports | Spring Boot · Spring Security · Thymeleaf · MySQL |
 | [Railway Reservation System](https://github.com/AlAshutosh/Railway-Reservation-System) | Train ticket booking with passenger and admin dashboards | Python · Django · SQLite |
 | [Coffee Shop Sales Analysis](https://github.com/AlAshutosh/Coffee-Shop-Sales-Analysis) | Dashboard on $698K of sales: peak hours, top products | Excel · Power Query |
-| [Amazon UI Clone](https://alashutosh.github.io/Amazon-Clone/) | Responsive homepage clone ([code](https://github.com/AlAshutosh/Amazon-Clone)) | HTML · CSS |
 | [Calculator](https://github.com/AlAshutosh/Calculator) | Cross-platform calculator app | Flutter · Dart |
 | [Temperature Converter](https://github.com/AlAshutosh/Temperature-Converter) | Android app for °C ⇄ °F | Android · Java |
 
