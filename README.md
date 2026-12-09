@@ -4,7 +4,7 @@
 B2B fintech platform's **Loan Origination (LOS)** and **Loan Management (LMS)** systems with
 Spring Boot, Hibernate and Oracle DB.
 
-- 💼 1.5+ years of experience: paid intern → SDE-1 → **SDE-2**
+- 💼 Nearly 2 years of experience: paid intern → SDE-1 → **SDE-2**
 - 🔧 I build REST APIs with validation, centralized error handling and Spring Security role-based access
 - 🔌 I integrate third-party financial and notification APIs
 - 🎓 MCA, Chandigarh University (2025) · BCA **Gold Medalist**, Rama University
