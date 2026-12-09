@@ -22,6 +22,11 @@ Spring Boot, Hibernate and Oracle DB.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 
+**Mobile & data:**
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+
 **Databases:**
 ![Oracle](https://img.shields.io/badge/Oracle_DB-F80000?style=flat&logo=oracle&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -37,16 +42,20 @@ Spring Boot, Hibernate and Oracle DB.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 
 ### 🚀 Featured projects
 
 | Project | What it is | Tech |
 |---|---|---|
-| [Banking App](https://github.com/Ashutosh-Gupta84/Banking-App) | Core-banking REST API: accounts, atomic fund transfers, transaction history, validation, unit tests | Spring Boot · JPA/Hibernate · MySQL · JUnit |
-| [Blog Application](https://github.com/Ashutosh-Gupta84/Blog-Application) | Blog platform with Spring Security login, owner-only editing and word-analytics reports | Spring Boot · Spring Security · Thymeleaf · MySQL |
-| [Railway Reservation System](https://github.com/Ashutosh-Gupta84/Railway-Reservation-System) | Train ticket booking with passenger and admin dashboards | Python · Django · SQLite |
-| [Coffee Shop Sales Analysis](https://github.com/Ashutosh-Gupta84/Coffee-Shop-Sales-Analysis) | Dashboard on $698K of sales: peak hours, top products | Excel · Power Query |
-| [Temperature Converter](https://github.com/Ashutosh-Gupta84/Temperature-Converter) | Android app for °C ⇄ °F | Android · Java |
+| [Blog Application](https://github.com/Ashutosh-Gupta84/Blog-Application) | Multi-user blog: explore and search all posts, comments, owner-only editing, admin role, word-frequency report | Spring Boot 4 · Spring Security 7 · Thymeleaf · MySQL · Docker |
+| [Banking App](https://github.com/Ashutosh-Gupta84/Banking-App) | Core-banking REST API: accounts, atomic fund transfers, filtered and paged statements, Swagger docs | Spring Boot 4 · Java 21 · JPA/Hibernate · MySQL · Docker |
+| [Railway Reservation System](https://github.com/Ashutosh-Gupta84/Railway-Reservation-System) | Train ticket booking: search, seats, payment, e-ticket, and an admin dashboard | Python · Django 5.2 · SQLite · Bootstrap |
+| [Temperature Converter](https://github.com/Ashutosh-Gupta84/Temperature-Converter) | Android app: live °C, °F and K conversion, Material 3, dark mode. [Download APK](https://github.com/Ashutosh-Gupta84/Temperature-Converter/releases/latest) | Android · Java · Material 3 · Espresso |
+| [Coffee Shop Sales Analysis](https://github.com/Ashutosh-Gupta84/Coffee-Shop-Sales-Analysis) | Sales analysis of 149K transactions ($698K): peak hours, top products, store comparison | Excel · Power Query · Python · pandas |
+
+Every project has automated tests or checks running in GitHub Actions.
 
 ### 📜 Certifications
 
