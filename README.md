@@ -46,7 +46,6 @@ Spring Boot, Hibernate and Oracle DB.
 | [Blog Application](https://github.com/Ashutosh-Gupta84/Blog-Application) | Blog platform with Spring Security login, owner-only editing and word-analytics reports | Spring Boot · Spring Security · Thymeleaf · MySQL |
 | [Railway Reservation System](https://github.com/Ashutosh-Gupta84/Railway-Reservation-System) | Train ticket booking with passenger and admin dashboards | Python · Django · SQLite |
 | [Coffee Shop Sales Analysis](https://github.com/Ashutosh-Gupta84/Coffee-Shop-Sales-Analysis) | Dashboard on $698K of sales: peak hours, top products | Excel · Power Query |
-| [Calculator](https://github.com/Ashutosh-Gupta84/Calculator) | Cross-platform calculator app | Flutter · Dart |
 | [Temperature Converter](https://github.com/Ashutosh-Gupta84/Temperature-Converter) | Android app for °C ⇄ °F | Android · Java |
 
 ### 📜 Certifications
