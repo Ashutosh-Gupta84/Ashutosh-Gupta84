@@ -49,9 +49,9 @@ Spring Boot, Hibernate and Oracle DB.
 
 | Project | What it is | Tech |
 |---|---|---|
-| [Blog Application](https://github.com/Ashutosh-Gupta84/Blog-Application) | Multi-user blog: explore and search all posts, comments, owner-only editing, admin role, word-frequency report | Spring Boot 4 · Spring Security 7 · Thymeleaf · MySQL · Docker |
-| [Banking App](https://github.com/Ashutosh-Gupta84/Banking-App) | Core-banking REST API: accounts, atomic fund transfers, filtered and paged statements, Swagger docs | Spring Boot 4 · Java 21 · JPA/Hibernate · MySQL · Docker |
-| [Railway Reservation System](https://github.com/Ashutosh-Gupta84/Railway-Reservation-System) | Train ticket booking: search, seats, payment, e-ticket, and an admin dashboard | Python · Django 5.2 · SQLite · Bootstrap |
+| [Banking App](https://github.com/Ashutosh-Gupta84/Banking-App) | Core-banking REST API: JWT login, idempotent fund transfers, optimistic locking, Flyway migrations, paged statements, tested on MySQL in CI | Spring Boot 4 · Java 25 · Spring Security · MySQL · Docker |
+| [Blog Application](https://github.com/Ashutosh-Gupta84/Blog-Application) | Multi-user blog: Markdown posts, likes, comments, search, admin role and a JSON API | Spring Boot 4 · Java 25 · Spring Security 7 · Thymeleaf · MySQL |
+| [Railway Reservation System](https://github.com/Ashutosh-Gupta84/Railway-Reservation-System) | Train ticket booking: search, seats, payment, e-ticket, staff-only admin, no double-booking | Python · Django 6.1 · PostgreSQL · Bootstrap |
 | [Temperature Converter](https://github.com/Ashutosh-Gupta84/Temperature-Converter) | Android app: live °C, °F and K conversion, Material 3, dark mode. [Download APK](https://github.com/Ashutosh-Gupta84/Temperature-Converter/releases/latest) | Android · Java · Material 3 · Espresso |
 | [Coffee Shop Sales Analysis](https://github.com/Ashutosh-Gupta84/Coffee-Shop-Sales-Analysis) | Sales analysis of 149K transactions ($698K): peak hours, top products, store comparison | Excel · Power Query · Python · pandas |
 
